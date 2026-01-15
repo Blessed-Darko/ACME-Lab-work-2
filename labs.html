@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiments & Labs – ACME Labs</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-labs">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">ACME Labs</a>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="tools.html">Tools</a></li>
+                    <li><a href="labs.html" class="active">Experiments</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button class="dark-mode-toggle" aria-label="Toggle dark mode">🌙</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Experiments & Labs</h1>
+            <p>Interactive demonstrations and educational experiments</p>
+        </div>
+    </section>
+
+    <!-- Experiments Section -->
+    <section class="experiments-section">
+        <div class="container">
+            <div class="experiments-grid">
+                <!-- Experiment 1 -->
+                <div class="experiment-card">
+                    <div class="experiment-image">
+                        <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="50" y="50" width="300" height="150" fill="none" stroke="currentColor" stroke-width="2" rx="5"/>
+                            <circle cx="150" cy="125" r="30" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="250" cy="125" r="30" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <line x1="180" y1="125" x2="220" y2="125" stroke="currentColor" stroke-width="2"/>
+                            <path d="M 120 95 L 120 65 L 130 70 Z" fill="currentColor" opacity="0.3"/>
+                            <path d="M 280 95 L 280 65 L 270 70 Z" fill="currentColor" opacity="0.3"/>
+                        </svg>
+                    </div>
+                    <div class="experiment-content">
+                        <h3>Algorithm Visualization</h3>
+                        <p>Interactive visualizations of sorting and searching algorithms including quicksort, mergesort, and binary search. Watch algorithms in action with step-by-step explanations.</p>
+                        <button class="expand-btn" data-target="exp1">Learn More ↓</button>
+                        <div class="experiment-details" id="exp1">
+                            <h4>What it demonstrates:</h4>
+                            <ul>
+                                <li>Time complexity analysis of different algorithms</li>
+                                <li>Visual comparison of sorting methods</li>
+                                <li>Understanding algorithm efficiency through animation</li>
+                            </ul>
+                            <h4>How to use:</h4>
+                            <p>Select an algorithm from the dropdown, adjust the array size, and watch the visualization. Each step is highlighted with color coding to show comparisons and swaps.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experiment 2 -->
+                <div class="experiment-card">
+                    <div class="experiment-image">
+                        <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="50" y="50" width="300" height="150" fill="none" stroke="currentColor" stroke-width="2" rx="5"/>
+                            <path d="M 80 150 Q 100 100, 120 120 T 160 140 T 200 130 T 240 150 T 280 120 T 320 140" 
+                                  fill="none" stroke="currentColor" stroke-width="3"/>
+                            <circle cx="120" cy="120" r="4" fill="currentColor"/>
+                            <circle cx="200" cy="130" r="4" fill="currentColor"/>
+                            <circle cx="280" cy="120" r="4" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <div class="experiment-content">
+                        <h3>Data Structure Explorer</h3>
+                        <p>Explore common data structures like arrays, linked lists, trees, and graphs. Build, modify, and traverse structures interactively to understand their behavior.</p>
+                        <button class="expand-btn" data-target="exp2">Learn More ↓</button>
+                        <div class="experiment-details" id="exp2">
+                            <h4>What it demonstrates:</h4>
+                            <ul>
+                                <li>Structure and organization of data</li>
+                                <li>Insertion, deletion, and traversal operations</li>
+                                <li>Memory representation and access patterns</li>
+                            </ul>
+                            <h4>How to use:</h4>
+                            <p>Choose a data structure type, then use the controls to add, remove, or search for elements. The visualization updates in real-time to show changes.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experiment 3 -->
+                <div class="experiment-card">
+                    <div class="experiment-image">
+                        <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="50" y="50" width="300" height="150" fill="none" stroke="currentColor" stroke-width="2" rx="5"/>
+                            <circle cx="120" cy="100" r="25" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="280" cy="100" r="25" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="200" cy="150" r="25" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <line x1="135" y1="112" x2="195" y2="143" stroke="currentColor" stroke-width="2"/>
+                            <line x1="205" y1="143" x2="265" y2="112" stroke="currentColor" stroke-width="2"/>
+                            <line x1="120" y1="100" x2="280" y2="100" stroke="currentColor" stroke-width="2" stroke-dasharray="5,5"/>
+                        </svg>
+                    </div>
+                    <div class="experiment-content">
+                        <h3>Network Topology Simulator</h3>
+                        <p>Simulate network topologies and observe packet routing, congestion, and network behavior. Learn how data travels through different network configurations.</p>
+                        <button class="expand-btn" data-target="exp3">Learn More ↓</button>
+                        <div class="experiment-details" id="exp3">
+                            <h4>What it demonstrates:</h4>
+                            <ul>
+                                <li>Network topology design principles</li>
+                                <li>Packet routing and switching mechanisms</li>
+                                <li>Network performance and bottleneck analysis</li>
+                            </ul>
+                            <h4>How to use:</h4>
+                            <p>Create nodes and connect them to build your network topology. Send packets between nodes and observe routing decisions, latency, and potential bottlenecks.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experiment 4 -->
+                <div class="experiment-card">
+                    <div class="experiment-image">
+                        <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="50" y="50" width="300" height="150" fill="none" stroke="currentColor" stroke-width="2" rx="5"/>
+                            <rect x="80" y="80" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <rect x="170" y="80" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <rect x="260" y="80" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <line x1="160" y1="120" x2="170" y2="120" stroke="currentColor" stroke-width="2"/>
+                            <line x1="250" y1="120" x2="260" y2="120" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="experiment-content">
+                        <h3>Cryptography Playground</h3>
+                        <p>Experiment with encryption and decryption techniques including Caesar cipher, RSA, and hash functions. Understand how cryptographic methods protect data.</p>
+                        <button class="expand-btn" data-target="exp4">Learn More ↓</button>
+                        <div class="experiment-details" id="exp4">
+                            <h4>What it demonstrates:</h4>
+                            <ul>
+                                <li>Encryption and decryption processes</li>
+                                <li>Key generation and management</li>
+                                <li>Hash functions and digital signatures</li>
+                            </ul>
+                            <h4>How to use:</h4>
+                            <p>Select a cryptographic method, enter your plaintext or encrypted data, and provide keys where needed. Observe the transformation process step by step.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experiment 5 -->
+                <div class="experiment-card">
+                    <div class="experiment-image">
+                        <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="50" y="50" width="300" height="150" fill="none" stroke="currentColor" stroke-width="2" rx="5"/>
+                            <path d="M 80 150 L 80 120 L 120 100 L 160 110 L 200 95 L 240 105 L 280 90 L 320 100 L 320 150 Z" 
+                                  fill="currentColor" opacity="0.2" stroke="currentColor" stroke-width="2"/>
+                            <line x1="80" y1="150" x2="320" y2="150" stroke="currentColor" stroke-width="2"/>
+                            <line x1="80" y1="120" x2="320" y2="120" stroke="currentColor" stroke-width="1" stroke-dasharray="2,2"/>
+                        </svg>
+                    </div>
+                    <div class="experiment-content">
+                        <h3>Performance Profiler</h3>
+                        <p>Analyze code performance with execution timing, memory usage tracking, and bottleneck identification. Understand optimization strategies through real-time metrics.</p>
+                        <button class="expand-btn" data-target="exp5">Learn More ↓</button>
+                        <div class="experiment-details" id="exp5">
+                            <h4>What it demonstrates:</h4>
+                            <ul>
+                                <li>Execution time measurement and analysis</li>
+                                <li>Memory consumption patterns</li>
+                                <li>Performance optimization techniques</li>
+                            </ul>
+                            <h4>How to use:</h4>
+                            <p>Run code snippets and observe performance metrics. Compare different implementations to see which performs better and identify areas for optimization.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experiment 6 -->
+                <div class="experiment-card">
+                    <div class="experiment-image">
+                        <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="50" y="50" width="300" height="150" fill="none" stroke="currentColor" stroke-width="2" rx="5"/>
+                            <circle cx="150" cy="125" r="40" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="250" cy="125" r="40" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path d="M 150 125 L 190 125 L 210 125" stroke="currentColor" stroke-width="2" marker-end="url(#arrowhead)"/>
+                            <defs>
+                                <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+                                    <polygon points="0 0, 10 3, 0 6" fill="currentColor"/>
+                                </marker>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="experiment-content">
+                        <h3>State Machine Simulator</h3>
+                        <p>Create and simulate finite state machines to understand automata theory, parsing, and state-based system design principles.</p>
+                        <button class="expand-btn" data-target="exp6">Learn More ↓</button>
+                        <div class="experiment-details" id="exp6">
+                            <h4>What it demonstrates:</h4>
+                            <ul>
+                                <li>State transitions and automata behavior</li>
+                                <li>Pattern matching and recognition</li>
+                                <li>Formal language processing concepts</li>
+                            </ul>
+                            <h4>How to use:</h4>
+                            <p>Define states, transitions, and input symbols to build your state machine. Test with input strings to see how the machine processes them and reaches final states.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>ACME Labs</h4>
+                    <p>Practical tools and experiments for the modern developer.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="tools.html">Tools</a></li>
+                        <li><a href="labs.html">Experiments</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ACME Labs. Built for learning and exploration.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tools & Utilities – ACME Labs</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-tools">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">ACME Labs</a>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="tools.html" class="active">Tools</a></li>
+                    <li><a href="labs.html">Experiments</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button class="dark-mode-toggle" aria-label="Toggle dark mode">🌙</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Tools & Utilities</h1>
+            <p>Practical software utilities for developers and tech enthusiasts</p>
+        </div>
+    </section>
+
+    <!-- Search and Filter Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-wrapper">
+                <input type="text" id="tool-search" class="search-input" placeholder="Search tools...">
+                <div class="category-filters">
+                    <button class="filter-btn active" data-category="all">All</button>
+                    <button class="filter-btn" data-category="networking">Networking</button>
+                    <button class="filter-btn" data-category="image">Image Utilities</button>
+                    <button class="filter-btn" data-category="web">Web Utilities</button>
+                    <button class="filter-btn" data-category="system">System Experiments</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Grid -->
+    <section class="tools-section">
+        <div class="container">
+            <div class="tools-grid" id="tools-container">
+                <!-- Networking Tools -->
+                <div class="tool-card" data-category="networking" id="networking">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 16h3a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2h-3m0 0V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h3m6-6h.01"/>
+                        </svg>
+                    </div>
+                    <h3>Network Monitor</h3>
+                    <p>Real-time network connection monitoring and bandwidth analysis tools for troubleshooting network issues.</p>
+                    <span class="tool-category">Networking</span>
+                    <a href="#" class="tool-link">Read More →</a>
+                </div>
+
+                <div class="tool-card" data-category="networking">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 20h9"/>
+                            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+                        </svg>
+                    </div>
+                    <h3>Port Scanner</h3>
+                    <p>Scan and analyze open ports on network hosts with detailed reporting and security insights.</p>
+                    <span class="tool-category">Networking</span>
+                    <a href="#" class="tool-link">Read More →</a>
+                </div>
+
+                <div class="tool-card" data-category="networking">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                        </svg>
+                    </div>
+                    <h3>DNS Resolver</h3>
+                    <p>Quick DNS lookup and resolution tools with reverse DNS capabilities and record type queries.</p>
+                    <span class="tool-category">Networking</span>
+                    <a href="#" class="tool-link">Read More →</a>
+                </div>
+
+                <!-- Image Utilities -->
+                <div class="tool-card" data-category="image" id="image">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <circle cx="8.5" cy="8.5" r="1.5"/>
+                            <path d="M21 15l-5-5L5 21"/>
+                        </svg>
+                    </div>
+                    <h3>Image Converter</h3>
+                    <p>Convert images between formats (JPG, PNG, WebP, SVG) with quality control and batch processing options.</p>
+                    <span class="tool-category">Image Utilities</span>
+                    <a href="#" class="tool-link">Read More →</a>
+                </div>
+
+                <div class="tool-card" data-category="image">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                            <circle cx="9" cy="9" r="2"/>
+                            <path d="M21 15l-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+                        </svg>
+                    </div>
+                    <h3>Image Resizer</h3>
+                    <p>Resize images to specific dimensions while maintaining aspect ratio with multiple resize algorithms.</p>
+                    <span class="tool-category">Image Utilities</span>
+                    <a href="#" class="tool-link">Read More →</a>
+                </div>
+
+                <div class="tool-card" data-category="image">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/>
+                            <path d="M18 3v6h-6M21 3l-9 9"/>
+                        </svg>
+                    </div>
+                    <h3>Image Optimizer</h3>
+                    <p>Compress and optimize images for web use while preserving visual quality and reducing file sizes.</p>
+                    <span class="tool-category">Image Utilities</span>
+                    <a href="#" class="tool-link">Read More →</a>
+                </div>
+
+                <!-- Web Utilities -->
+                <div class="tool-card" data-category="web" id="web">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="16 18 22 12 16 6"/>
+                            <polyline points="8 6 2 12 8 18"/>
+                        </svg>
+                    </div>
+                    <h3>JSON Formatter</h3>
+                    <p>Format, validate, and prettify JSON data with syntax highlighting and error detection capabilities.</p>
+                    <span class="tool-category">Web Utilities</span>
+                    <a href="#" class="tool-link">Read More →</a>
+                </div>
+
+                <div class="tool-card" data-category="web">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                            <line x1="16" y1="13" x2="8" y2="13"/>
+                            <line x1="16" y1="17" x2="8" y2="17"/>
+                            <polyline points="10 9 9 9 8 9"/>
+                        </svg>
+                    </div>
+                    <h3>Base64 Encoder/Decoder</h3>
+                    <p>Encode and decode text or binary data to/from Base64 format with support for various data types.</p>
+                    <span class="tool-category">Web Utilities</span>
+                    <a href="#" class="tool-link">Read More →</a>
+                </div>
+
+                <div class="tool-card" data-category="web">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="9 11 12 14 22 4"/>
+                            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                        </svg>
+                    </div>
+                    <h3>URL Parser</h3>
+                    <p>Parse and analyze URLs, extracting components like protocol, domain, path, query parameters, and fragments.</p>
+                    <span class="tool-category">Web Utilities</span>
+                    <a href="#" class="tool-link">Read More →</a>
+                </div>
+
+                <div class="tool-card" data-category="web">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 20h9"/>
+                            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+                        </svg>
+                    </div>
+                    <h3>HTML Formatter</h3>
+                    <p>Format and beautify HTML code with proper indentation, tag validation, and syntax highlighting.</p>
+                    <span class="tool-category">Web Utilities</span>
+                    <a href="#" class="tool-link">Read More →</a>
+                </div>
+
+                <!-- System Experiments -->
+                <div class="tool-card" data-category="system" id="system">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3>Memory Analyzer</h3>
+                    <p>Analyze memory usage patterns and performance metrics in web applications and browser environments.</p>
+                    <span class="tool-category">System Experiments</span>
+                    <a href="#" class="tool-link">Read More →</a>
+                </div>
+
+                <div class="tool-card" data-category="system">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                    </div>
+                    <h3>Performance Timer</h3>
+                    <p>Measure execution time and performance of code snippets with detailed timing analysis and profiling.</p>
+                    <span class="tool-category">System Experiments</span>
+                    <a href="#" class="tool-link">Read More →</a>
+                </div>
+
+                <div class="tool-card" data-category="system">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <h3>Browser Info</h3>
+                    <p>Display comprehensive browser and system information including user agent, viewport size, and capabilities.</p>
+                    <span class="tool-category">System Experiments</span>
+                    <a href="#" class="tool-link">Read More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>ACME Labs</h4>
+                    <p>Practical tools and experiments for the modern developer.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="tools.html">Tools</a></li>
+                        <li><a href="labs.html">Experiments</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ACME Labs. Built for learning and exploration.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
+
